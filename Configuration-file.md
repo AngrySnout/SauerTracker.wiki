@@ -11,7 +11,7 @@ The main configuration file is tracker.json. A sample config file is provided as
     - **update**: boolean. Whether to update the server list from the master server. Default: _true_.
     - **name**: string. Master server host name. Default: _"sauerbraten.org"_.
     - **port**: number. Master server port. Default: _28787_.
-* **irc: object. Contains options for the IRC bot. Properties:
+* **irc**: object. Contains options for the IRC bot. Properties:
     - **server**: string. The IRC server's host name. Set to null to disable the bot. Default: _"irc.gamesurge.net"_.
     - **port**: number. IRC server port. Default: _6667_.
     - **nick**: string. The bot's nick. Default: _"MyTracker"_.

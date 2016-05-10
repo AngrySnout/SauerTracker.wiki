@@ -21,9 +21,6 @@ The main configuration file is tracker.json. A sample config file is provided as
 * **serverPort**: number. HTTP server port. Default: _80_.
 * **secureServerPort**: number. HTTPS server port. Default: _443_.
 * **baseElo**: number. Elo of new players. Default: _1200_.
-* **database**: object. Contains options for Knex. Properties:
-    - **client**: string. Type of the database. This is a legacy option, where SQLite was supported, but for now should always be "pg". Default: _"pg"_.
-    - **connection**: string. The database connection string. Default: _"postgres://user:password@server/database"_.
-    - **searchPath**: string. Defalt: _"knex,public"_.
+* **databaseConnection**: string. The database connection string. Default: _"postgres://user:password@server/database"_.
 
-The tracker supports SSL. At start up it will look for _ssl/key.pem_, _ssl/cert.pem_, and _ssl/ca.pem_. If they are found, they will loaded and SSL will be enabled. Otherwise, it will be disabled and the server will only listen to _serverPort_.
+The tracker supports SSL. At start up it will look for _ssl/key.pem_, _ssl/cert.pem_, and _ssl/ca.pem_. If they are found, they will be loaded and SSL will be enabled. Otherwise, it will be disabled and the server will only listen to _serverPort_.

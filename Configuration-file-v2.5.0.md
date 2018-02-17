@@ -1,3 +1,5 @@
+This content applies to version 2.5.0 and newer version of the Tracker.
+
 The main configuration file is *tracker.json*. A sample config file is provided as tracker.default.cfg. The only properties that you **must** change before running the Tracker are *postgresURL* and *redisURL*. The file has the following structure:
 
 * **website.enable**: boolean - Whether to serve web pages and API requests Default: *true*

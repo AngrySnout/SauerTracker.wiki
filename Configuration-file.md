@@ -1,3 +1,5 @@
+> This content applies to version 2.4.0 and older versions of the Tracker.
+
 The main configuration file is tracker.json. A sample config file is provided as tracker.default.cfg. The file contains the following properties:
 
 * **debug**: boolean. If set to 'false', the tracker will try to not crash in case of an error. Default: _true_.

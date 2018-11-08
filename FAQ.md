@@ -13,7 +13,7 @@ Read the following rules carefully before requesting your clan be added to the c
 - Only one clantag is allowed per clan. A different clantag is considered a different clan, and requires a new 15 day waiting period.
 - If your clan is not active for at least 15 days after addition to the Tracker, it will be removed, and a new 15 day waiting period will be required.
 
-If your clan meets the criteria above, [create an issue](https://github.com/AngrySnout/SauerTracker/issues) or use SauerTracker's [Discord server](https://discordapp.com/invite/CzGZXsQ) and I will add it.
+If your clan meets the criteria above, [create an issue](https://github.com/AngrySnout/SauerTracker/issues) or use [SauerTracker's Discord server](https://discordapp.com/invite/CzGZXsQ) and I will add it.
 
 ## At what rate are servers pinged?
 Servers with players are pinged 3 times every 5 seconds, one ping of each type (info, player stats, and team scores). The rest of the servers are only pinged once every 10 seconds. However, when a server approaches intermission, the ping delay is reduced from 5 to 2 seconds until the beginning of intermission, to record end-game stats as accurately as possible.
